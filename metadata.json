@@ -1,0 +1,6 @@
+{
+  "name": "Farmer Friend – FreshGuard",
+  "description": "Integrated Smart Agriculture, Equipment Rental, Weather Intelligence & Post-Harvest Management Platform for SDG 12.3",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
